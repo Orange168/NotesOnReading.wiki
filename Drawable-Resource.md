@@ -1,0 +1,1 @@
+- [ Resource Type](http://developer.android.com/guide/topics/resources/available-resources.html "developer.android.com Resource Type") 
