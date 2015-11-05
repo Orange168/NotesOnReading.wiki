@@ -5,10 +5,11 @@
 - Develop 
  - API Guides 
    - [User Interface ](https://github.com/Orange168/NotesOnReading/wiki/User-Interface "User Interface ")
+   - [Drawable Resources ](https://github.com/Orange168/NotesOnReading/wiki/Drawable-Resource "Drawable Resource")
 - Emoji;
 - Task lists;
 - HTML tags decode;
-- Flowchart and Sequence Diagram;
+
 
 #### Editor.md directory
 
