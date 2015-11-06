@@ -10,8 +10,27 @@
 - Emoji;
 - Task lists;
 - HTML tags decode;
+- some code waiting for arrangements
+```java
+if(viewToMeasure.getViewTreeObserver().isAlive()) {
+        viewToMeasure.getViewTreeObserver().addOnGlobalLayoutListener(new OnGlobalLayoutListener() {
+            @Override
+            public void onGlobalLayout() {
+                if(viewToMeasure.getViewTreeObserver().isAlive()) {
+                    // only need to calculate once, so remove listener
+                    viewToMeasure.getViewTreeObserver().removeGlobalOnLayoutListener(this);
+                }
 
+                // you can get the view's height and width here
 
+                // the listener might not have been 'alive', and so might not have been removed....so you are only
+                // 99% sure the code you put here will only run once.  So, you might also want to put some kind
+                // of "only run the first time called" guard in here too                                        
+
+            }
+        });            
+    }
+```
 #### Editor.md directory
 
     editor.md/
