@@ -10,6 +10,10 @@
 - Emoji;
 - Task lists;
 - HTML tags decode;
+
+### Notes on Reading 
+- [New Technique](https://github.com/Orange168/NotesOnReading/wiki/New-Technique "New Technique")
+
 - some code waiting for arrangements
 ```java
 if(viewToMeasure.getViewTreeObserver().isAlive()) {
