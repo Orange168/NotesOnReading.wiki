@@ -7,9 +7,7 @@
    - [User Interface ](https://github.com/Orange168/NotesOnReading/wiki/User-Interface "User Interface ")
     - [Drawable Resources ](https://github.com/Orange168/NotesOnReading/wiki/Drawable-Resource "Drawable Resource")
 
-- Emoji;
-- Task lists;
-- HTML tags decode;
+ - [Reference](https://github.com/Orange168/NotesOnReading/wiki/Reference "Reference") [[1]developer.android.com][reference]
 
 ### Notes on Reading 
 - [New Technique](https://github.com/Orange168/NotesOnReading/wiki/New-Technique "New Technique")
@@ -57,3 +55,4 @@ if(viewToMeasure.getViewTreeObserver().isAlive()) {
 <!-- 繁體中文 -->
 <script src="../dist/js/languages/zh-tw.js"></script>
 ```
+[reference]: http://developer.android.com/reference/packages.html "developer.android.com"
