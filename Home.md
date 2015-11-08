@@ -1,13 +1,15 @@
 [TOC]
 
 #### Google Android SDK doc notes
-- Design 
-- Develop 
- - API Guides 
-   - [User Interface ](https://github.com/Orange168/NotesOnReading/wiki/User-Interface "User Interface ")
-    - [Drawable Resources ](https://github.com/Orange168/NotesOnReading/wiki/Drawable-Resource "Drawable Resource")
+######Design 
+######Develop 
 
- - [Reference](https://github.com/Orange168/NotesOnReading/wiki/Reference "Reference") [[1]developer.android.com][reference]
+ * [API Guides ](http://developer.android.com/guide/index.html "API Guides ")
+   * [App Component](https://github.com/Orange168/NotesOnReading/wiki/App-Components)
+   * [User Interface ](https://github.com/Orange168/NotesOnReading/wiki/User-Interface "User Interface ")
+   * [Drawable Resources ](https://github.com/Orange168/NotesOnReading/wiki/Drawable-Resource "Drawable Resource")
+
+ * [Reference](https://github.com/Orange168/NotesOnReading/wiki/Reference "Reference") [[1]developer.android.com][reference]
 
 ### Notes on Reading 
 - [New Technique](https://github.com/Orange168/NotesOnReading/wiki/New-Technique "New Technique")
