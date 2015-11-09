@@ -51,6 +51,29 @@ if(viewToMeasure.getViewTreeObserver().isAlive()) {
             ...
 
 ```html
+```html
+Custom Logging 
+see in the LogCat:
+Crashlytics.log(int priority, String tag, String msg) <==> Crashlytics.log(Log.ERROR, "MyApp", "Higgs-Boson detected! Bailing out..."); 
+Don't write to LogCat
+Crashlytics.log(msg) ;
+Custom Keys
+Crashlytics.setInt("current_level", 3);
+Crashlytics.setString("last_UI_action", "logged_in");
+
+User Information
+void setUserIdentifier(String identifier); 
+void setUserName(String name); 
+void setUserEmail(String email); 
+Logging Caught Exceptions
+
+try {
+  myMethodThatThrows();
+} catch (Exception e) {
+  Crashlytics.logException(e);
+  // handle your exception here! 
+}
+```
 <!-- English -->
 <script src="../dist/js/languages/en.js"></script>
 
