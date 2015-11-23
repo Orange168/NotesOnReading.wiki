@@ -3,6 +3,7 @@
 #### The Class Diagram
 ##### Basics
 - Default value
+
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig2.jpg)  name(parameter list) : type of value returned
 
 - Visibility
@@ -18,6 +19,7 @@
 
 ##### Inheritance 
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig4.jpg)
+
 Or using tree notation
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig5.jpg)
 >Italicized indicates that BanckAccount is a abstract class, and withdrawal is abstract method
@@ -37,6 +39,7 @@ There are five types of associations.
 > This means that when an instance of a Flight class is associated with an instance of a FrequentFlyer class, there will also be an instance of a MileageCredit class.
 
 - Reflexive associations
+
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig14.gif)
 >When a class is associated to itself, this does not mean that a class's instance is related to itself, but that an instance of the class is related to another instance of the class.
 
@@ -46,15 +49,29 @@ There are five types of associations.
 
 #####Aggregation
 - Basic aggregation
+
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig12.jpg)
 >In an aggregation relationship, the child class instance can outlive its parent class.
 
 - Composition aggregation
+
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig13.jpg)
 >the child class's instance lifecycle is dependent on the parent class's instance lifecycle.
 
 ##### Instances
 For example: `Donald : person`
-![An example instance of a Plane class](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig16.jpg)  An example instance of a Plane class
 
+![An example instance of a Plane class](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig16.jpg)  An example instance of a Plane class
+UML 2 allows for the modeling of the relationships/associations at the instance level as well
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig17.jpg)
+
+##### Roles
+>Modeling the instances of classes is sometimes more detailed than one might wish. Sometimes, you may simply want to model a class's relationship at a more generic level. In such cases, you should use the role notation. The role notation is very similar to the instances notation. 
+
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig18.gif)
+
+#####Internal Structures
+> In UML 2, the internal structure notation lets you more clearly show how that class's parts relate to each other.
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig19.gif)
+
+
