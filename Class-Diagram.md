@@ -61,8 +61,9 @@ There are five types of associations.
 ##### Instances
 For example: `Donald : person`
 
-![An example instance of a Plane class](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig16.jpg)  An example instance of a Plane class
-UML 2 allows for the modeling of the relationships/associations at the instance level as well
+![An example instance of a Plane class](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig16.jpg)  
+
+An example instance of a Plane class UML 2 allows for the modeling of the relationships/associations at the instance level as well
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig17.jpg)
 
 ##### Roles
@@ -71,7 +72,8 @@ UML 2 allows for the modeling of the relationships/associations at the instance 
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig18.gif)
 
 #####Internal Structures
-> In UML 2, the internal structure notation lets you more clearly show how that class's parts relate to each other.
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig19.gif)
+> In UML 2, the internal structure notation lets you more clearly show how that class's parts relate to each other.
+
 
 
