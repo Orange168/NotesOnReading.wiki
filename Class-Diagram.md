@@ -1,0 +1,60 @@
+[TOC]
+
+#### The Class Diagram
+##### Basics
+- Default value
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig2.jpg)  name(parameter list) : type of value returned
+
+- Visibility
+
+|  Mark |Visbility Types  |
+| :------------: | :------------: |
+| #  | protected  |
+| ~  | package  |
+|  - | private  |
+|  + | public  |
+
+
+
+##### Inheritance 
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig4.jpg)
+Or using tree notation
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig5.jpg)
+>Italicized indicates that BanckAccount is a abstract class, and withdrawal is abstract method
+
+##### Associations
+There are five types of associations. 
+-  Bi-directional (standard) association
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig6.jpg)
+>bi-directional; this means that both classes are aware of each other and their relationship 
+
+-   Uni-directional association
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig7.jpg)
+>In a uni-directional association, two classes are related, but only one class knows that the relationship exists.
+
+- Association class
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig11.jpg)
+> This means that when an instance of a Flight class is associated with an instance of a FrequentFlyer class, there will also be an instance of a MileageCredit class.
+
+- Reflexive associations
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig14.gif)
+>When a class is associated to itself, this does not mean that a class's instance is related to itself, but that an instance of the class is related to another instance of the class.
+
+
+##### Interface
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig10.gif)
+
+#####Aggregation
+- Basic aggregation
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig12.jpg)
+>In an aggregation relationship, the child class instance can outlive its parent class.
+
+- Composition aggregation
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig13.jpg)
+>the child class's instance lifecycle is dependent on the parent class's instance lifecycle.
+
+##### Instances
+For example: `Donald : person`
+![An example instance of a Plane class](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig16.jpg)  An example instance of a Plane class
+
+![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig17.jpg)
