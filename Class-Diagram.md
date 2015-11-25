@@ -47,6 +47,9 @@ There are five types of associations.
 ##### Interface
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig10.gif)
 
+#####Nestings
+![](http://www.sparxsystems.com/images/screenshots/uml2_tutorial/CL12.GIF)
+
 #####Aggregation
 - Basic aggregation
 
@@ -75,5 +78,10 @@ An example instance of a Plane class UML 2 allows for the modeling of the relati
 ![](http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig19.gif)
 > In UML 2, the internal structure notation lets you more clearly show how that class's parts relate to each other.
 
+#### Sample
+![](http://www.sparxsystems.com/images/screenshots/uml2_tutorial/cl01.png)
 
-
+[[1] UML basics: The class diagram][UML basics: The class diagram]
+[UML basics: The class diagram]: http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/ "UML basics: The class diagram"
+[[2] UML 2 Class Diagram][UML 2 Class Diagram]
+[UML 2 Class Diagram]: http://www.sparxsystems.com/resources/uml2_tutorial/uml2_classdiagram.html "UML 2 Class Diagram"
