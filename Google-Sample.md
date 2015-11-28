@@ -43,6 +43,7 @@ arrays.xml
     </array>
 </resources>
 ```
+- Write app file to `/data/data/com.example.android.storageprovider/files`
 ```java
     private int[] getResourceIdArray(int arrayResId) {
         TypedArray ar = getContext().getResources().obtainTypedArray(arrayResId);
@@ -66,6 +67,7 @@ arrays.xml
             ins.close();
             buffer = outputStream.toByteArray();
             String filename = getContext().getResources().getResourceEntryName(resId) + extension;
+            ///data/data/com.example.android.storageprovider/files
             FileOutputStream fos = getContext().openFileOutput(filename, Context.MODE_PRIVATE);
             fos.write(buffer);
             fos.close();
