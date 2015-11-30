@@ -75,6 +75,7 @@ activity_main.xml
 
 #####Designtime attributes
 ![](http://tools.android.com/_/rsrc/1380837498962/tips/layout-designtime-attributes/design-attributes.png)
+
 These are attributes which are used when the layout is rendered in the tool,but have no impact on the runtime.
 
 **How to use it**
@@ -82,7 +83,9 @@ These are attributes which are used when the layout is rendered in the tool,but 
 1. Add `xmlns:tools="http://schemas.android.com/tools"` to root layout
 1. Use the `tools:` namespace rather than the `android: `namespace:
 1. In general, you can set any Android framework attribute as a designtime attribute; 
-###### [Tools Attributes](http://tools.android.com/tech-docs/tools-attributes "Tools Attributes")
+
+##### [Tools Attributes](http://tools.android.com/tech-docs/tools-attributes "Tools Attributes")
+
 **tools:layout**
 ```xml 
 <fragment android:name="com.example.master.ItemListFragment" tools:layout="@android:layout/list_content" />
@@ -115,13 +118,12 @@ These are attributes which are used when the layout is rendered in the tool,but 
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:menu="menu1,menu2" />
-	```
-
+```
 
 **Use styles**
 - Note to accumulate common use Style
 - Split a large style file into other files
-``` 
+```xml
 styles_home.xml
 styles_item_details.xml
 styles_forms.xml
@@ -144,8 +146,8 @@ colors.xml than just a mapping from a color name to an RGBA value.Names such as 
     <color name="blue">#2A91BD</color>
     <color name="orange">#FF9D2F</color>
     <color name="red">#FF432F</color>
-	```
-	
+```
+
 **Treat dimens.xml like colors.xml.**
 ```xml
 <resources>
@@ -169,14 +171,14 @@ colors.xml than just a mapping from a color name to an RGBA value.Names such as 
 </resources>
 ```
 **Strings.xml**
-- Name your strings with keys that `resemble namespaces`, and don't be afraid of repeating a value for two or more keys. Languages are complex, so namespaces are necessary to bring context and break ambiguity.
-Bad
+- Name your strings with keys that `resemble namespaces`, and don't be afraid of repeating a value for two or more keys. Languages are complex, so namespaces are necessary to bring context and break ambiguity.  
+**Bad**
 ```xml
 <string name="network_error">Network error</string>
 <string name="call_failed">Call failed</string>
 <string name="map_failed">Map loading failed</string>
 ```
-Good 
+**Good **
 ```xml
 <string name="error.message.network">Network error</string>
 <string name="error.message.call">Call failed</string>
@@ -204,7 +206,7 @@ Good
 </merge>
 ```
 
-**Beware of problems related to WebViews. ** 
+**Beware of problems related to WebViews.**
 [WebViews can also leak memory ](http://stackoverflow.com/questions/3130654/memory-leak-in-webview "WebViews can also leak memory ")
 ```java
 public class TestActivity extends Activity {
@@ -245,9 +247,9 @@ public class TestActivity extends Activity {
 **Common configure**
 To prevent ProGuard from
 - stripping  classes or class members,    
->-keep class com.futurice.project.MyClass { *; }
+> -keep class com.futurice.project.MyClass { *; }
 - obfuscating classes or class members,   
->-keepnames class com.futurice.project.MyClass { *; }
+> -keepnames class com.futurice.project.MyClass { *; }
 - [Template](https://github.com/futurice/android-best-practices/blob/master/templates/rx-architecture/app/proguard-rules.pro "Template") ,[more Proguard Template ](http://proguard.sourceforge.net/#manual/examples.html "more Proguard Template ")
 
 **Tips**.
