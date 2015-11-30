@@ -1,6 +1,6 @@
 ####   Dynamic Loading
-- [Like web app release version](http://bugly.qq.com/blog/?p=781#rd) 
-[Nuwa](https://github.com/jasonross/Nuwa "Nuwa") 女娲（Nuwa），可以热修复Android应用，可以加快编译。参考Qzone，纯JAVA实现，支持Dalvik和ART虚拟机
+- [Like web app release version](http://bugly.qq.com/blog/?p=781#rd) ==> 
+[open source Nuwa](https://github.com/jasonross/Nuwa "Nuwa") 女娲（Nuwa），可以热修复Android应用，可以加快编译
 - [Dynamic-loading](https://github.com/singwhatiwanna/dynamic-load-apk)
 - Alibaba
 [dexposed](https://github.com/alibaba/dexposed "dexposed") AOP (Aspect-oriented Programming) framework for Android app development
