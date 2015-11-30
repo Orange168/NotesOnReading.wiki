@@ -233,7 +233,7 @@ public class TestActivity extends Activity {
 }
 ```
 #### Test frameworks
-- JUnit tests [connectedAndroidTest](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Testing "connectedAndroidTest") ,using [extension of JUnit with helpers for Android. ](http://developer.android.com/reference/android/test/package-summary.html "extension of JUnit with helpers for Android. ") Follow the official guide [[1]](http://developer.android.com/tools/testing/testing_android.html "[1]") [[2] ](http://developer.android.com/training/testing.html "[2] ")for testing.
+- JUnit tests [connectedAndroidTest](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Testing "connectedAndroidTest") ,using [extension of JUnit with helpers for Android. ](http://developer.android.com/reference/android/test/package-summary.html "extension of JUnit with helpers for Android. ") Follow the official guide  [[1]](http://developer.android.com/tools/testing/testing_android.html  "[1]") [[2] ](http://developer.android.com/training/testing.html "[2] ")for testing.
 -  [Robolectric](http://robolectric.org/ "Robolectric") only for unit tests, not for views.
 - [Robotium](https://github.com/robotiumtech/robotium "Robotium") makes writing UI tests easy.
 
