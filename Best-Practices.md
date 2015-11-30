@@ -240,6 +240,7 @@ public class TestActivity extends Activity {
 #### [Proguard configuration](http://proguard.sourceforge.net/ "Proguard configuration")
  ProGuard can cause application crash when thd build command is succeeded :
 `ClassNotFoundException`, `NoSuchFieldException`, similar etc.
+
 **What's you can do **
 - See the ProGuard remove `app/build/outputs/proguard/release/usage.txt`
 - See the ProGuard obfuscated: `app/build/outputs/proguard/release/usage.txt`
@@ -247,9 +248,9 @@ public class TestActivity extends Activity {
 **Common configure**
 To prevent ProGuard from
 - stripping  classes or class members,    
-> -keep class com.futurice.project.MyClass { *; }
+ > -keep class com.futurice.project.MyClass { *; }
 - obfuscating classes or class members,   
-> -keepnames class com.futurice.project.MyClass { *; }
+ > -keepnames class com.futurice.project.MyClass { *; }
 - [Template](https://github.com/futurice/android-best-practices/blob/master/templates/rx-architecture/app/proguard-rules.pro "Template") ,[more Proguard Template ](http://proguard.sourceforge.net/#manual/examples.html "more Proguard Template ")
 
 **Tips**.
