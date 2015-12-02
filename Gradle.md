@@ -1,7 +1,7 @@
 #### 加速Android Studio/Gradle构建
 **OS configuration path**
-- `Linux:` /home/<username>/.gradle/
-- `Mac :` /Users/<username>/.gradle/ 
+- `Linux:` /home/\<username\>/.gradle/
+- `Mac :` /Users/\<username\>/.gradle/ 
 - `Windows:` C:\Users\<username>\.gradle 
 
 **Gradle.properties Performance**
