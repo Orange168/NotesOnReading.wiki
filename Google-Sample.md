@@ -43,9 +43,15 @@ Arrays.xml
     </array>
 </resources>
 ```
- Write app file to `/data/data/<package>/files`
+ Write app raw files to `/data/data/<package>/files`
 ```java
-    private int[] getResourceIdArray(int arrayResId) {
+//
+int[] imageResIds = getResourceIdArray(R.array.image_res_ids);
+        for (int resId : imageResIds) {
+            writeFileToInternalStorage(resId, ".jpeg");
+  }
+
+private int[] getResourceIdArray(int arrayResId) {
         TypedArray ar = getContext().getResources().obtainTypedArray(arrayResId);
         int len = ar.length();
         int[] resIds = new int[len];
@@ -54,7 +60,8 @@ Arrays.xml
         }
         ar.recycle();
         return resIds;
-    }
+}
+
  private void writeFileToInternalStorage(int resId, String extension) {
         InputStream ins = getContext().getResources().openRawResource(resId);
         ByteArrayOutputStream outputStream = new ByteArrayOutputStream();
