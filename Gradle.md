@@ -53,3 +53,36 @@ Setting --> compiler --> VM Options
 
 
 [JVM系列三:JVM参数设置、分析]: http://www.cnblogs.com/redcreen/archive/2011/05/04/2037057.html " JVM系列三:JVM参数设置、分析"
+
+#### Chapter 64. The Gradle Wrapper
+**gradle-wrapper.properties**
+```
+distributionBase=GRADLE_USER_HOME #<usrname>/.gradle
+distributionPath=wrapper/dists
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
+distributionUrl=https\://services.gradle.org/distributions/gradle-2.8-all.zip
+```
+**Intent**
+- support diff OS
+- guarantee the version of Gradle that the build was designed to work with. 
+- use the project gradle eviroment without needing to install gradle beforehand. 
+
+**gradlew file**
+The gradlew command can be used exactly the same way as the gradle command.
+- run gradlew, the wrapper checks if a Gradle distribution for the wrapper is available (checks `GRADLE_USER_HOME/wrapper/dists` have the specified gradle version)
+- If it didn't find a Gradle distribution, it will use download `distributionUrl` to  it first.
+
+**Verification of downloaded Gradle distributions**
+```
+> shasum -a 256 gradle-2.4-all.zip
+371cb9fbebbe9880d147f59bab36d61eee122854ef8c9ee1ecf12b82368bcf10  gradle-2.4-all.zip
+#configuration  gradle-wrapper.properties
+distributionSha256Sum=371cb9fbebbe9880d147f59bab36d61eee122854ef8c9ee1ecf12b82368bcf10
+```
+Similar the wrapper download the specify distribution and verify it:
+ .gradle/wrapper/dists/gradle-2.3-all/`4frmts9dq8ier673ls7ki38n97`/gradle-2.3-all.zip
+
+**Tips**
+- Specify a local distribution file (gradle-2.8-all.zip) relative to the location of gradle-wrapper.properties
+`distributionUrl=file\:/work/Environment/gradle/gradle-2.3-all.zip`
