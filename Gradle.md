@@ -54,7 +54,7 @@ Setting --> compiler --> VM Options
 
 [JVM系列三:JVM参数设置、分析]: http://www.cnblogs.com/redcreen/archive/2011/05/04/2037057.html " JVM系列三:JVM参数设置、分析"
 
-#### Chapter 64. The Gradle Wrapper
+#### [Chapter 64. The Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html "Chapter 64. The Gradle Wrapper")
 **gradle-wrapper.properties**
 ```
 distributionBase=GRADLE_USER_HOME #<usrname>/.gradle
@@ -81,6 +81,7 @@ The gradlew command can be used exactly the same way as the gradle command.
 distributionSha256Sum=371cb9fbebbe9880d147f59bab36d61eee122854ef8c9ee1ecf12b82368bcf10
 ```
 Similar the wrapper download the specify distribution and verify it:
+
  .gradle/wrapper/dists/gradle-2.3-all/`4frmts9dq8ier673ls7ki38n97`/gradle-2.3-all.zip
 
 **Tips**
