@@ -5,8 +5,8 @@
    	* Fires an intent to spin up the "file chooser" UI and select an image.
      */
     public void performFileSearch() {
-        // BEGIN_INCLUDE (use_open_document_intent)
-        // ACTION_OPEN_DOCUMENT is the intent to choose a file via the system's file browser.
+	// BEGIN_INCLUDE (use_open_document_intent)
+	// ACTION_OPEN_DOCUMENT is the intent to choose a file via the system's file browser.
         Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
         // Filter to only show results that can be "opened", such as a file (as opposed to a list
         // of contacts or timezones)
@@ -21,8 +21,8 @@
         // END_INCLUDE (use_open_document_intent)
     }
 ```
-####StorageProvider api-23
-arrays.xml
+####StorageProvider -23
+Arrays.xml
 ```xml
 <resources>
     <array name="image_res_ids">
@@ -43,7 +43,7 @@ arrays.xml
     </array>
 </resources>
 ```
-- Write app file to `/data/data/com.example.android.storageprovider/files`
+ Write app file to `/data/data/<package>/files`
 ```java
     private int[] getResourceIdArray(int arrayResId) {
         TypedArray ar = getContext().getResources().obtainTypedArray(arrayResId);
@@ -77,9 +77,9 @@ arrays.xml
         }
     }
 ```
-
+Get MimeType
 ```java
-  private static String getTypeForName(String name) {
+    private static String getTypeForName(String name /*file.getName*/) {
         final int lastDot = name.lastIndexOf('.');
         if (lastDot >= 0) {
             final String extension = name.substring(lastDot + 1);
@@ -91,4 +91,35 @@ arrays.xml
         return "application/octet-stream";
     }
 ```
+Get recent use files in specified dir such as` /mnt/sdcard`
 
+```java
+        final File parent = getFileForDocId(rootId); //such as /mnt/sdcard
+        // Create a queue to store the most recent documents, which orders by last modified.
+        PriorityQueue<File> lastModifiedFiles = new PriorityQueue<File>(5, new Comparator<File>() {
+            public int compare(File i, File j) {
+                return Long.compare(i.lastModified(), j.lastModified());
+            }
+        });
+
+        // Iterate through all files and directories in the file structure under the root.  If
+        // the file is more recent than the least recently modified, add it to the queue,
+        // limiting the number of results.
+        final LinkedList<File> pending = new LinkedList<File>();
+
+        // Start by adding the parent to the list of files to be processed
+        pending.add(parent);
+
+        // Do while we still have unexamined files
+        while (!pending.isEmpty()) {
+            // Take a file from the list of unprocessed files
+            final File file = pending.removeFirst();
+            if (file.isDirectory()) {
+                // If it's a directory, add all its children to the unprocessed list
+                Collections.addAll(pending, file.listFiles());
+            } else {
+                // If it's a file, add it to the ordered queue.
+                lastModifiedFiles.add(file);
+            }
+        }
+```
