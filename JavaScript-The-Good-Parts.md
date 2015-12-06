@@ -31,7 +31,7 @@ path:   goodparts
 query:  q
 hash:   fragment
 ```
-> there are a picture to show 01  noncapturing??
+![](https://github.com/Orange168/NotesOnReading/blob/master/src/books/javascript/javascript_good_parts_parse_url.png)
 
 (?:([A-Za-z]+):)?
 This factor matches a `scheme` name, but `only if `it is followed by a : (colon). 
@@ -68,6 +68,8 @@ character, which will be matched literally.
 - The . wil match any character except a line-ending character($).
 
 **Another example: **
+
+![](https://github.com/Orange168/NotesOnReading/blob/master/src/books/javascript/javascript_good_parts_parse_number.png)
 
  a regular expression that matches numbers. Numbers can have an integer part with an optional minus sign, an optional fractional part, and an optional exponent part.
  ```javascript
@@ -195,10 +197,14 @@ which includes the characters from ! through / and : through @ and [ through ` a
 -  the complementing of a class. If the first character after the [ is ^, then the class excludes the specified characters. So [^!-\/:-@\[-`{-~] matches any character that is not one of the ASCII special characters.
 
 **Regexp Class Escape**
+![](https://github.com/Orange168/NotesOnReading/blob/master/src/books/javascript/javascript_good_parts_regexp_class_escape.png)
 
 The rules of escapement within a character class are slightly different than those for a regexp factor. [\b] is the backspace character. Here are the special characters that should be escaped in a character class: - / [ \ ] ^
 
 **Regexp Quantiﬁer**
+
+![](https://github.com/Orange168/NotesOnReading/blob/master/src/books/javascript/javascript_good_parts_regexp_quantifier.png)
+
 -  So, /www/ matches the same as /w{3}/. {3,6} will match 3, 4, 5, or 6 times. {3,} will match 3 or more times.
 - ? is the same as {0,1}. * is the same as {0,}. + is the same as {1,}.
 
