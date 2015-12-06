@@ -90,7 +90,6 @@ north           NO      Margot Weber        4.5     .89     5       9
 ```
 [[1] linux grep命令详解][linux grep命令详解]
 
-
 ####Linux termial shortcut
 
 
