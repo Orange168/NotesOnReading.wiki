@@ -1,6 +1,8 @@
 #Linux Shell 
 #### Grep
+
 **Common use **
+
 ```sh
 usage:  grep [-acinv] [] [--color=aruto] 'search_string' finename
 -c, --count ; count how many time 'search_string' find in a fine
@@ -28,7 +30,7 @@ usage:  grep [-acinv] [] [--color=aruto] 'search_string' finename
 		DividerItemDecoration.java:import android.support.v7.widget.LinearLayoutManager;
 		RecyclerViewDemoActivity.java:import android.support.v7.widget.LinearLayoutManager;
 ```
-a sample 
+A sample 
 ```
 Syntax:  grep -v -e "pattern" -e "pattern"
 sample:
@@ -56,33 +58,33 @@ Extention grep (grep -E or egrep)
 egrep 'NW|EA' testfile     
 northwest       NW      Charles Main        3.0     .98     3       34
 eastern         EA      TB Savage           4.4     .84     5       20
-	
+
 grep 'NW\|EA' testfile # extent char add "\" grep auto add -E option 
 northwest       NW      Charles Main        3.0     .98     3       34
 eastern         EA      TB Savage           4.4     .84     5       20
 
- egrep '3+' testfile
- grep -E '3+' testfile
- grep '3\+' testfile  
- #has same product
- northwest       NW      Charles Main          3.0     .98     3       34
+egrep '3+' testfile
+grep -E '3+' testfile
+grep '3\+' testfile  
+#has same product
+northwest       NW      Charles Main          3.0     .98     3       34
 western         WE      Sharon Gray           5.3     .97     5       23
 northeast       NE      AM Main Jr.           5.1     .94     3       13
 central         CT      Ann Stephens          5.7     .94     5       13
 
- egrep '2\.?[0-9]' testfile 
- grep -E '2\.?[0-9]' testfile
- grep '2\.\?[0-9]' testfile 
- # Has same result :
- western         WE       Sharon Gray          5.3     .97     5       23
+egrep '2\.?[0-9]' testfile 
+grep -E '2\.?[0-9]' testfile
+grep '2\.\?[0-9]' testfile 
+# Has same result :
+western         WE       Sharon Gray          5.3     .97     5       23
 southwest       SW      Lewis Dalsass         2.7     .8      2       18
 eastern         EA       TB Savage             4.4     .84     5       20
 
- egrep '(no)+' testfile
- grep -E '(no)+' testfile
- grep '\(no\)\+' testfile
- #Has same result 
- northwest       NW      Charles Main        3.0     .98     3       34
+egrep '(no)+' testfile
+grep -E '(no)+' testfile
+grep '\(no\)\+' testfile
+#Has same result 
+northwest       NW      Charles Main        3.0     .98     3       34
 northeast       NE       AM Main Jr.        5.1     .94     3       13
 north           NO      Margot Weber        4.5     .89     5       9
 ```
