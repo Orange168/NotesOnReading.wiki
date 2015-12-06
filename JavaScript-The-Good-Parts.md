@@ -1,3 +1,11 @@
+#### grep 常用命令
+
+
+
+
+
+
+
 ## JavaScript The Good Parts
 ### Chapter 7 Regular Expressions
 #### An Example
@@ -33,7 +41,7 @@ This factor matches a `scheme` name, but `only if `it is followed by a : (colon)
 - The `[...] indicates a char-acter class`. This character class, A-Za-z, contains 26 uppercase letters and 26 lower-case letters. The hyphens indicate ranges, from A to Z. The` suffix + ` indicates that the character class will be matched one or more times. The group is followed by the :
 character, which will be matched literally.
 
-**Capturing group 2 (\\) :  **    (\/{0,3})
+**Capturing group 2 (\\) : **    (\/{0,3})
 - **\/** indicates that a / (slash) character should be matched. 
 - **{0,3}** indicates that the / will be matched 0 or 1 or 2 or 3 time .
 
@@ -60,6 +68,7 @@ character, which will be matched literally.
 - The . wil match any character except a line-ending character($).
 
 **Another example: **
+
  a regular expression that matches numbers. Numbers can have an integer part with an optional minus sign, an optional fractional part, and an optional exponent part.
  ```javascript
  var parse_number = /^-?\d+(?:\.\d*)?(?:e[+\-]?\d+)?$/i;
@@ -125,6 +134,7 @@ document.writeln(y.lastIndex);    // 10
 "into".match(/in|int/)
 ```
 It wouldn’t match int because the match of in was successful.
+
 **Regexp Factor** 
 ```
 \ / [ ] ( ) { } ? + * | . ^ $
@@ -149,7 +159,9 @@ followed by whitespace followed by the same word.
 
 **Regexp Group**
 There are four kinds of groups:
+
 *Capturing*
+
 *Noncapturing* 
 - has a (?: prefix
 - faster performance 
@@ -164,4 +176,30 @@ There are four kinds of groups:
 -  It is like a positive lookahead group, except that it matches only if it fails to match. This is not a good part.
 
 **Regexp Class**
+
 A regexp class is a convenient way of specifying one of a set of characters.  For exam-ple, if we wanted to match a vowel, we could write (?:a|e|i|o|u), but it is more con-veniently written as the class [aeiou].
+Classes provide two other conveniences. 
+-  ranges of characters can be specified. So, the set of 32 ASCII special characters:
+```
+! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ ` { | } ~
+```
+could be written as:
+```
+(?:!|"|#|\$|%|&|'|\(|\)|\*|\+|,|-|\.|\/|:|;|<|=|>|@|\[|\\|]|\^|_|` |\{|\||\}|~)
+```
+but is slightly more nicely written as:
+```
+[!-\/:-@\[-`{-~]
+```
+which includes the characters from ! through / and : through @ and [ through ` and { through ~. It is still pretty nasty looking.
+-  the complementing of a class. If the first character after the [ is ^, then the class excludes the specified characters. So [^!-\/:-@\[-`{-~] matches any character that is not one of the ASCII special characters.
+
+**Regexp Class Escape**
+
+The rules of escapement within a character class are slightly different than those for a regexp factor. [\b] is the backspace character. Here are the special characters that should be escaped in a character class: - / [ \ ] ^
+
+**Regexp Quantiﬁer**
+-  So, /www/ matches the same as /w{3}/. {3,6} will match 3, 4, 5, or 6 times. {3,} will match 3 or more times.
+- ? is the same as {0,1}. * is the same as {0,}. + is the same as {1,}.
+
+Matching tends to be greedy, matching as many repetitions as possible up to the limit, if there is one. If the quantifier has an extra ? suffix, then matching tends to be lazy, attempting to match as few repetitions as possible. It is usually best to stick with the greedy matching.
