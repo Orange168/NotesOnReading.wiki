@@ -1,10 +1,3 @@
-#### grep 常用命令
-
-
-
-
-
-
 
 ## JavaScript The Good Parts
 ### Chapter 7 Regular Expressions
@@ -172,10 +165,12 @@ There are four kinds of groups:
 *Positive lookahead*
 - has a (?= prefix 
 -  It is like a noncapturing group except that after the group matches, the text is rewound to where the group started, effectively matching nothing. This is not a good part.
+> (?=pattern) 非获取匹配，正向肯定预查，在任何匹配pattern的字符串开始处匹配查找字符串，该匹配不需要获取供以后使用。例如，“Windows(?=95|98|NT|2000)”能 匹配“Windows2000”中的“Windows”，但不能匹配“Windows3.1”中的“Windows”。预查不消耗字符，也就是说，在一个匹配发生后，在最后一次匹配之后立即开始下一次匹配的搜索，而不是从包含预查的字符之后开始。
 
 *Negative lookahead*
-- has a (?! prefix 
+- has a (?!pattern)
 -  It is like a positive lookahead group, except that it matches only if it fails to match. This is not a good part.
+> 非获取匹配，正向否定预查，在任何不匹配pattern的字符串开始处匹配查找字符串，该匹配不需要获取供以后使用。例如“Windows(?!95|98|NT|2000)”能匹配“Windows3.1”中的“Windows”，但不能匹配“Windows2000”中的“Windows”。
 
 **Regexp Class**
 
